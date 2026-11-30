@@ -1,0 +1,5 @@
+0 apple
+1 banana
+2 strawberry
+3 melon
+4 pomegranate

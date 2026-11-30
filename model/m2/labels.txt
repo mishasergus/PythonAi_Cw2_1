@@ -1,0 +1,4 @@
+0 up
+1 down
+2 right_up
+3 left_up
